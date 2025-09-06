@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Saksham Kumar Chandel<br><br>🎓 2nd year student at JIIT, Noida<br><br>💻 Exploring Web Development (MERN Stack) & C++ DSA<br><br>🚀 Aspiring contributor for Google Summer of Code (GSoC)<br><br>🌱 Currently working on projects like a blog website and student management system<br><br>⚡ Passionate about building clean, impactful, and scalable solutions<br><br>🏋️ Outside of coding, I’m into fitness, self-growth, and creating motivational content
+Hi, I’m Saksham Kumar Chandel<br><br>🎓 2nd year student at JIIT, Noida<br><br>💻 Exploring Web Development (MERN Stack) & C++ DSA<br><br>🌱 Currently working on projects like a blog website and student management system<br><br>⚡ Passionate about building clean, impactful, and scalable solutions<br><br>🏋️ Outside of coding, I’m into fitness, self-growth, and creating motivational content
 
 
 ## 🌐 Socials:
